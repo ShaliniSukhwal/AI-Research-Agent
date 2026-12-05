@@ -1,4 +1,50 @@
+# Python
 venv/
-.env
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Backend Uploaded Files
+backend/uploads/
+backend/uploads_backup/
+backend/uploads_quarantine/
+
+# Vector Database
+backend/chroma_data/
+backend/chroma_data_backup/
+
+# Local Data Analysis Files
+backend/data_analysis/
+
+# React / Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Logs
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary Test Files
+cleanup_test.txt
+pii_test.txt
+
+# Local backups
+*-backup.py
+
+# Local security test data
+backend/security_test.txt
